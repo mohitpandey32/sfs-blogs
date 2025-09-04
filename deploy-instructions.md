@@ -3,12 +3,14 @@
 ## Option 1: Deploy to Vercel (Recommended)
 
 ### Prerequisites:
+
 1. GitHub account
 2. MongoDB Atlas account (free)
 
 ### Steps:
 
 1. **Push to GitHub:**
+
    ```bash
    git init
    git add .
@@ -19,6 +21,7 @@
    ```
 
 2. **Deploy to Vercel:**
+
    - Go to https://vercel.com
    - Sign up with GitHub
    - Click "New Project"
